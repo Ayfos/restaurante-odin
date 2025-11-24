@@ -1,0 +1,469 @@
+:root {
+
+    --color-primary: #1a1a1a;
+    --color-secondary: #c9a96e;
+    --color-accent: #8b4513;
+    --color-light: #f8f8f8;
+    --color-text: #333333;
+    --color-text-light: #666666;
+
+    /* Tipografía */
+    --font-primary: 'Georgia', serif;
+    --font-secondary: 'Arial', sans-serif;
+
+    /* Espaciado*/
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-secondary);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-light);
+}
+
+/* HEADER Y NAVEGACIÓN */
+header {
+    background-color: var(--color-primary);
+    padding: var(--spacing-sm) 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background: transparent;
+    border: 2px solid var(--color-secondary);
+    color: var(--color-secondary);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-family: var(--font-primary);
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+}
+
+.nav-btn:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+.hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: var(--color-light);
+    text-align: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-family: var(--font-primary);
+    font-size: 4rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-secondary);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.slogan {
+    font-size: 1.8rem;
+    margin-bottom: var(--spacing-md);
+    font-style: italic;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    max-width: 600px;
+}
+
+.cta-button {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    border: none;
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: 1.2rem;
+    font-family: var(--font-primary);
+    cursor: pointer;
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+}
+
+/* SECCIONES GENERALES */
+section {
+    padding: var(--spacing-lg) var(--spacing-md);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* DESCRIPCIÓN */
+.description {
+    text-align: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.description h2 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.description p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--color-text);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ESPECIALIDADES */
+.specialties {
+    text-align: center;
+    background-color: white;
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.specialties h2 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.specialty-item {
+    background: var(--color-light);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+}
+
+.specialty-item:hover {
+    transform: translateY(-5px);
+}
+
+.specialty-item h3 {
+    color: var(--color-accent);
+    margin-bottom: var(--spacing-xs);
+    font-family: var(--font-primary);
+}
+
+.specialty-item p {
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+/* HORARIOS */
+.hours {
+    text-align: center;
+    padding: var(--spacing-lg) var(--spacing-md);
+    background-color: var(--color-primary);
+    color: var(--color-light);
+}
+
+.hours h2 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    color: var(--color-secondary);
+    margin-bottom: var(--spacing-md);
+}
+
+.hours-list {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.hour-item {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hour-item:last-child {
+    border-bottom: none;
+}
+
+.days {
+    font-weight: bold;
+}
+
+.time {
+    color: var(--color-secondary);
+}
+
+/* INFORMACIÓN DE CONTACTO */
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-md);
+    max-width: 1000px;
+    margin: 0 auto var(--spacing-xl);
+    text-align: center;
+}
+
+.contact-item {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-item h3 {
+    color: var(--color-accent);
+    margin-bottom: var(--spacing-xs);
+    font-family: var(--font-primary);
+}
+
+.contact-item p {
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+/* FORMULARIO DE RESERVAS */
+.contact-form {
+    background: white;
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-form h2 {
+    font-family: var(--font-primary);
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    font-size: 2.2rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+}
+
+.form-group {
+    margin-bottom: var(--spacing-md);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: var(--spacing-sm);
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: var(--font-secondary);
+    transition: all 0.3s ease;
+    background-color: var(--color-light);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact-form button {
+    width: 100%;
+    background: var(--color-secondary);
+    color: var(--color-primary);
+    border: none;
+    padding: var(--spacing-sm);
+    font-size: 1.2rem;
+    font-family: var(--font-primary);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    margin-top: var(--spacing-sm);
+}
+
+.contact-form button:hover {
+    background: #b89454;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== DISEÑO RESPONSIVE ===== */
+
+/* TABLETS (768px - 1024px) */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .slogan {
+        font-size: 1.5rem;
+    }
+
+    .specialties-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-sm);
+    }
+
+    section {
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+
+    .contact-info {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+/* MÓVILES (320px - 768px) */
+@media (max-width: 768px) {
+
+    /* Header y Navegación */
+    nav {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+        align-items: center;
+    }
+
+    .nav-btn {
+        width: 200px;
+        text-align: center;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: var(--spacing-lg) var(--spacing-sm);
+        min-height: 60vh;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .slogan {
+        font-size: 1.2rem;
+    }
+
+    .cta-button {
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: 1rem;
+    }
+
+    /* Tipografía */
+    .description h2,
+    .specialties h2,
+    .hours h2,
+    .contact-form h2 {
+        font-size: 2rem;
+    }
+
+    .description p {
+        font-size: 1rem;
+    }
+
+    /* Grid y Layout */
+    .specialties-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr !important;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact Info */
+    .contact-item {
+        text-align: center;
+        margin-bottom: var(--spacing-md);
+    }
+
+    /* Horarios */
+    .hour-item {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-xs);
+    }
+
+    /* Formulario */
+    .contact-form {
+        padding: var(--spacing-md);
+    }
+}
+
+/* MÓVILES PEQUEÑOS (320px - 480px) */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .slogan {
+        font-size: 1rem;
+    }
+
+    .description h2,
+    .specialties h2,
+    .hours h2 {
+        font-size: 1.8rem;
+    }
+
+    .contact-form {
+        padding: var(--spacing-md);
+    }
+
+    .contact-form h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* ESCRITORIOS GRANDES (1440px+) */
+@media (min-width: 1440px) {
+    .hero h1 {
+        font-size: 5rem;
+    }
+
+    .slogan {
+        font-size: 2.2rem;
+    }
+}
